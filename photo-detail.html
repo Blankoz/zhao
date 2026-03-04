@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>照片详情</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-color: #f9f9f7;
+            background-image: url('images/detail_bg.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+        }
+        .back {
+            position: absolute;
+            top: 48px;
+            left: 43px;
+            cursor: pointer;
+            color: #2c2c2c;
+            font-size: 16px;
+            font-family: 'Huiwen-mincho', sans-serif;
+            transition: color 0.2s;
+        }
+        .back:hover {
+            color: #000;
+        }
+        .detail-container {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start; /* Align text to left of photo */
+            gap: 16px;
+        }
+        .main-photo {
+            max-width: 90vw;
+            max-height: 80vh;
+            width: auto;
+            height: auto;
+            border-radius: 3px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+        .param-text {
+             width: 207px;
+             margin-top: 8px;
+             line-height: 13px;
+             letter-spacing: -0.44px;
+             color: #2c2c2cc2;
+             font-family: Sora, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+             font-size: 11px;
+        }
+    </style>
+</head>
+<body>
+    <div class="back" id="back" onclick="location.href='photography.html'">← 返回摄影集</div>
+    
+    <div class="detail-container">
+         <img id="main-photo" src="images/detail_image9.png" alt="Photo Detail" class="main-photo">
+         <p class="param-text">f/5.6  1/125s  IOS 300  3270x2180</p>
+    </div>
+    <script>
+        (function () {
+            function q(n) { return new URLSearchParams(location.search).get(n) || ''; }
+            function setPhoto(id) {
+                var img = document.getElementById('main-photo');
+                if (!img) return;
+                var tried = 0;
+                var sources = [];
+                if (id) {
+                    sources.push('images/detail/' + id + '.png');        // 可覆盖：放置自定义详情图
+                    sources.push('images/photo_' + id + '.png');         // 退回使用列表页对应图
+                }
+                sources.push('images/detail_image9.png');                // 最终兜底
+                function loadNext() {
+                    if (tried >= sources.length) return;
+                    img.src = sources[tried++];
+                }
+                img.onerror = loadNext;
+                loadNext();
+            }
+            document.addEventListener('DOMContentLoaded', function () {
+                setPhoto(q('id'));
+            });
+        })();
+    </script>
+</body>
+</html>

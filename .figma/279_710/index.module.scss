@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+}
+
+.group8 {
+  position: relative;
+  opacity: 0.86;
+  width: 339px;
+  height: 516px;
+
+  .rectangle1 {
+    position: absolute;
+    right: -7px;
+    bottom: 74px;
+    border-radius: 3px;
+    width: 343px;
+    height: 442px;
+  }
+
+  .rectangle2 {
+    position: absolute;
+    right: -4px;
+    bottom: 71px;
+    border-radius: 3px;
+    width: 343px;
+    height: 442px;
+  }
+}

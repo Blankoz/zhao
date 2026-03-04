@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+
+.group36 {
+  display: flex;
+  align-items: center;
+  padding-right: 1px;
+  width: 840px;
+  height: 85px;
+
+  .union {
+    display: flex;
+    flex-grow: 1;
+    align-items: flex-start;
+    margin-left: -1px;
+    padding: 11px 114px 51px 623px;
+    background-image: url(../image/mmbo5b27-zrytxwt.svg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    .text {
+      line-height: 23px;
+      letter-spacing: -0.77px;
+      color: #5d5d5c;
+      font-family: Sora, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 19px;
+    }
+  }
+}

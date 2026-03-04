@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sketchbook</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&family=Just+Me+Again+Down+Here&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="frame2">
+        <!-- Header / Nav -->
+        <div class="group3">
+            <p class="home">Home</p>
+            <p class="home">About</p>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="autoWrapper4">
+            <!-- Left Text Column -->
+            <div class="autoWrapper">
+                <p class="text">个人经历</p>
+                <p class="text2">作品集</p>
+                <p class="text3">摄影集</p>
+                <p class="text4">自我介绍</p>
+                <p class="aLifetimeDevotedToLo">
+                    A Lifetime Devoted To Love And Liberty.
+                </p>
+            </div>
+
+            <!-- Right Visual Column -->
+            <div class="autoWrapper3">
+                <div class="frame">
+                    <div class="autoWrapper2">
+                        <div class="todoS">
+                            <p class="tOdo">TODO:</p>
+                        </div>
+                        <img src="images/flower-logo.png" class="flowerLogo" alt="Flower Logo">
+                    </div>
+                    <p class="hiThisIsMySketchbook">
+                        Hi,This Is My<br>Sketchbook.
+                    </p>
+                </div>
+                <img src="images/computer-setup.png" class="group32" alt="Computer Setup">
+            </div>
+        </div>
+
+        <!-- Divider Line -->
+        <div class="line1"></div>
+
+        <!-- Footer -->
+        <div class="group21">
+            <div class="group16">
+                <p class="home">Email</p>
+                <p class="zhaomou001GmailCom">zhaomou001@gmail.com</p>
+            </div>
+            <div class="group17">
+                <p class="home">Instagram</p>
+                <p class="zhaomou001GmailCom">@Blankoz</p>
+            </div>
+            <div class="group16">
+                <p class="home">小红书</p>
+                <p class="zhaomou001GmailCom">@花生怪人</p>
+            </div>
+            <div class="group16">
+                <p class="home">bili</p>
+                <p class="zhaomou001GmailCom">@追尾气的少年_</p>
+            </div>
+            <div class="group16">
+                <p class="home">steam</p>
+                <p class="zhaomou001GmailCom">@花生怪人</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        (function () {
+            var img = document.querySelector('.group32');
+            if (img) {
+                img.style.cursor = 'pointer';
+                img.addEventListener('click', function () {
+                    img.classList.remove('shake');
+                    void img.offsetWidth;
+                    img.classList.add('shake');
+                });
+            }
+
+            function bindNav(selector, href) {
+                var el = document.querySelector(selector);
+                if (!el) return;
+                el.setAttribute('role', 'link');
+                el.tabIndex = 0;
+                el.addEventListener('click', function () {
+                    window.location.href = href;
+                });
+                el.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        window.location.href = href;
+                    }
+                });
+            }
+
+            bindNav('.text', 'experiences.html');
+            bindNav('.text2', 'portfolio.html');
+            bindNav('.text3', 'photography.html');
+            bindNav('.text4', 'about.html');
+            
+            var aboutHeader = Array.from(document.querySelectorAll('.group3 .home')).find(function(el){ return el.textContent.trim() === 'About'; });
+            if (aboutHeader) {
+                aboutHeader.setAttribute('role', 'link');
+                aboutHeader.tabIndex = 0;
+                aboutHeader.style.cursor = 'pointer';
+                aboutHeader.addEventListener('click', function(){ window.location.href = 'about.html'; });
+                aboutHeader.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); window.location.href='about.html'; }});
+            }
+        })();
+    </script>
+</body>
+</html>

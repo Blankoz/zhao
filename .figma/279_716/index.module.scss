@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+}
+
+.group10 {
+  position: relative;
+  opacity: 0.86;
+  width: 339px;
+  height: 516px;
+
+  .rectangle1 {
+    position: absolute;
+    right: -7px;
+    bottom: 74px;
+    opacity: 0.2;
+    border-radius: 3px;
+    width: 343px;
+    height: 442px;
+  }
+
+  .rectangle2 {
+    position: absolute;
+    right: -4px;
+    bottom: 71px;
+    opacity: 0.8;
+    border-radius: 3px;
+    width: 343px;
+    height: 442px;
+  }
+}

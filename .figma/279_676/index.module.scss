@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+
+.frame2 {
+  position: relative;
+  background: #f9f9f7;
+  width: 1280px;
+  height: 884px;
+  overflow: hidden;
+
+  .frame {
+    position: absolute;
+    top: -343px;
+    left: 184px;
+    width: 898px;
+    height: 1598px;
+    rotate: 90deg;
+  }
+
+  .image8 {
+    position: absolute;
+    top: 490px;
+    left: 480px;
+    width: 313px;
+    height: 228px;
+    background-image: url(../image/mmcgdaeo-y5oxyd6.png);
+    background-position: -70px 0px;
+    background-size: 122.44% 110.16%;
+    background-repeat: no-repeat;
+    filter: drop-shadow(0px 4px 30px #00000045);
+  }
+}

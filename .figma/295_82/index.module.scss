@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+.frame {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #f9f9f7;
+  padding: 815px 164px 235px;
+  width: 1280px;
+  height: 1186px;
+  overflow: hidden;
+
+  .autoWrapper {
+    position: relative;
+    margin-left: 53px;
+    width: 849px;
+    height: 84px;
+
+    .rectangle41 {
+      position: absolute;
+      right: -50px;
+      bottom: -20px;
+      width: 952px;
+      height: 20px;
+    }
+
+    .rectangle43 {
+      position: absolute;
+      right: -1px;
+      bottom: -1px;
+      width: 853px;
+      height: 191px;
+    }
+
+    .union {
+      position: absolute;
+      top: -126px;
+      left: 9px;
+      width: 830px;
+      height: 84px;
+    }
+
+    .union2 {
+      position: absolute;
+      top: -104px;
+      left: 6px;
+      width: 835px;
+      height: 84px;
+    }
+
+    .group25 {
+      position: absolute;
+      top: -79px;
+      left: 4px;
+      width: 840px;
+      height: 84px;
+    }
+
+    .union3 {
+      display: flex;
+      position: absolute;
+      top: -52px;
+      left: 4px;
+      align-items: flex-start;
+      padding: 11px 110px 51px 619px;
+      width: 840px;
+      height: 85px;
+      background-image: url(../image/mmbnmmea-w5hqfok.svg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+
+      .text {
+        line-height: 23px;
+        letter-spacing: -0.77px;
+        color: #5d5d5c;
+        font-family: Huiwen-mincho, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 19px;
+      }
+    }
+
+    .union4 {
+      display: flex;
+      position: absolute;
+      top: -598px;
+      left: 2px;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 7px 133px 157px 47px;
+      width: 844px;
+      height: 654px;
+      background-image: url(../image/mmbnmmea-dukfdz1.svg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+
+      .text2 {
+        margin: 0px 0px 0px 312px;
+        line-height: 23px;
+        letter-spacing: -0.77px;
+        color: #5d5d5c;
+        font-family: Huiwen-mincho, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 19px;
+      }
+
+      .text3 {
+        margin: 55px 0px 0px;
+        line-height: 23px;
+        letter-spacing: -0.77px;
+        color: #5d5d5c;
+        font-family: Huiwen-mincho, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 19px;
+      }
+
+      .text4 {
+        margin: 8px 0px 0px;
+        line-height: 17px;
+        letter-spacing: -0.55px;
+        color: #2c2c2c78;
+        font-family: Huiwen-mincho, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 14px;
+      }
+
+      .image7 {
+        margin-top: 39px;
+        margin-left: 84px;
+        border-radius: 14px;
+        width: 579px;
+        height: 324px;
+        background-image: url(../image/mmbnmmeb-96wkfcn.png);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        filter: drop-shadow(0px -1px 43px #0000003b);
+      }
+    }
+
+    .group24 {
+      display: flex;
+      position: absolute;
+      top: 0;
+      left: 0;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 849px;
+      height: 84px;
+
+      .rectangle45 {
+        display: flex;
+        align-items: center;
+        align-self: stretch;
+        margin-right: 625px;
+        margin-left: 41px;
+        padding: 7px 35px 8px 38px;
+        background-image: url(../image/mmbnmmea-6rue6z6.svg);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        .text5 {
+          line-height: 23px;
+          letter-spacing: -0.77px;
+          color: #ffffff;
+          font-family: Huiwen-mincho, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 19px;
+        }
+      }
+
+      .rectangle44 {
+        width: 849px;
+        height: 46px;
+      }
+    }
+  }
+
+  .rectangle42 {
+    margin-top: 20px;
+    width: 952px;
+    height: 32px;
+  }
+}

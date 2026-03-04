@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品集</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .subContent { margin-top: 225px; padding-right: 74px; padding-left: 43px; display: flex; flex-direction: column; align-items: flex-start; }
+        .back { margin-top: 48px; cursor: pointer; color: #2c2c2c; font-family: "Huiwen-mincho", sans-serif; }
+        .back:hover { color: #000; }
+        .title { font-family: "Huiwen-mincho", "Noto Sans SC", sans-serif; font-size: 32px; color: #2c2c2c; margin-top: 201px; margin-left: 43px; }
+        
+        .portfolio-img-container {
+            margin: 60px auto 0;
+            width: 70vw;
+            max-width: 952px;
+            position: relative;
+            left: 0;
+            display: block;
+        }
+        .portfolio-img {
+            max-width: 100%;
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .portfolio-stage { position: relative; display: inline-block; }
+        .hotspot {
+            position: absolute;
+            display: block;
+            cursor: pointer;
+            /* Invisible interactive area */
+            background: transparent;
+        }
+        .hotspot:focus-visible { outline: 2px dashed #999; outline-offset: 2px; }
+        
+        /* Modal Styles */
+        .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 9999; justify-content: center; align-items: center; opacity: 0; transition: opacity 0.3s; }
+        .modal.active { display: flex; opacity: 1; }
+        .modal-content { position: relative; max-width: 90vw; max-height: 90vh; transform: scale(0.9); transition: transform 0.3s; }
+        .modal.active .modal-content { transform: scale(1); }
+        .modal-img { max-width: 100%; max-height: 90vh; display: block; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.5); cursor: pointer; }
+        .modal-close { position: absolute; top: -40px; right: 0; color: #fff; font-size: 30px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="frame2">
+        <div class="group3">
+            <p class="home">Home</p>
+            <p class="home">About</p>
+        </div>
+
+        <div class="title">作品集</div>
+        
+        <div class="portfolio-img-container">
+            <img src="images/screenshot_326_5.png" class="portfolio-img" alt="作品集展示">
+            <a class="hotspot" aria-label="平面 001" href="#" title="平面 001" style="left:71.5%; top:26%; width:11%; height:7%;"></a>
+            <a class="hotspot" aria-label="宣传册 001" href="#" title="宣传册 001" style="left:44.3%; top:31.6%; width:12.8%; height:7.3%;"></a>
+            <a class="hotspot" aria-label="文创 001" href="#" title="文创 001" style="left:13.9%; top:40.4%; width:10.5%; height:7.3%;"></a>
+        </div>
+
+        <div class="line1"></div>
+
+        <div class="group21">
+            <div class="group16">
+                <p class="home">Email</p>
+                <p class="zhaomou001GmailCom">zhaomou001@gmail.com</p>
+            </div>
+            <div class="group17">
+                <p class="home">Instagram</p>
+                <p class="zhaomou001GmailCom">@Blankoz</p>
+            </div>
+            <div class="group16">
+                <p class="home">小红书</p>
+                <p class="zhaomou001GmailCom">@花生怪人</p>
+            </div>
+            <div class="group16">
+                <p class="home">bili</p>
+                <p class="zhaomou001GmailCom">@追尾气的少年_</p>
+            </div>
+            <div class="group16">
+                <p class="home">steam</p>
+                <p class="zhaomou001GmailCom">@花生怪人</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Structure -->
+    <div id="brochureModal" class="modal" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <img src="images/brochure_popup.png" class="modal-img" alt="宣传册预览">
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            // Home Link Navigation
+            var homeLinks = document.querySelectorAll('.home');
+            homeLinks.forEach(function(link) {
+                if (link.textContent.trim() === 'Home') {
+                    link.style.cursor = 'pointer';
+                    link.setAttribute('role', 'button');
+                    link.setAttribute('tabindex', '0');
+                    link.addEventListener('click', function() {
+                        window.location.href = 'index.html';
+                    });
+                    link.addEventListener('keydown', function(e) {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            window.location.href = 'index.html';
+                        }
+                    });
+                } else if (link.textContent.trim() === 'About') {
+                    link.style.cursor = 'pointer';
+                    link.setAttribute('role', 'button');
+                    link.setAttribute('tabindex', '0');
+                    link.addEventListener('click', function() {
+                        window.location.href = 'about.html';
+                    });
+                    link.addEventListener('keydown', function(e) {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            window.location.href = 'about.html';
+                        }
+                    });
+                }
+            });
+        })();
+
+        // Modal Logic
+        function openModal(e) {
+            if(e) e.preventDefault();
+            const modal = document.getElementById('brochureModal');
+            modal.style.display = 'flex';
+            setTimeout(() => modal.classList.add('active'), 10);
+        }
+        
+        function closeModal() {
+            const modal = document.getElementById('brochureModal');
+            modal.classList.remove('active');
+            setTimeout(() => modal.style.display = 'none', 300);
+        }
+        
+        // Bind click event to "宣传册 001" hotspot
+        document.addEventListener('DOMContentLoaded', function() {
+            const brochureLink = document.querySelector('a[aria-label="宣传册 001"]');
+            if(brochureLink) {
+                brochureLink.addEventListener('click', openModal);
+            }
+            const modalImg = document.querySelector('#brochureModal .modal-img');
+            if (modalImg) {
+                modalImg.addEventListener('click', function(e){
+                    e.stopPropagation();
+                    window.open('https://www.figma.com/community/file/1611132729201736829', '_blank');
+                });
+            }
+            // Close on Escape key
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') closeModal();
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>摄影集</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .subContent { margin-top: 225px; padding-right: 74px; padding-left: 43px; display: flex; flex-direction: column; align-items: flex-start; position: relative; min-height: 1250px; }
+        .back { margin-top: 48px; cursor: pointer; color: #2c2c2c; font-family: "Huiwen-mincho", sans-serif; }
+        .back:hover { color: #000; }
+        .title { font-family: "Huiwen-mincho", "Noto Sans SC", sans-serif; font-size: 32px; color: #2c2c2c; }
+        .content { margin-top: 16px; color: #2c2c2c; }
+        
+        /* removed container; coordinates compensate padding-left (43px) and +60px top gap */
+        
+        .photo-stage {
+            position: relative;
+            width: 1537px;
+            height: 1085px;
+            margin: 0 auto;
+            transform-origin: top left;
+        }
+
+        .photo-item {
+            position: absolute;
+            display: block;
+            border-radius: 3px;
+            box-shadow: none;
+            transition: transform 0.3s ease, z-index 0.3s;
+            transform-origin: center left;
+            will-change: transform;
+            cursor: pointer;
+        }
+        
+        .photo-item:hover {
+            transform: perspective(1000px) rotateY(-15deg) translateX(48px);
+        }
+
+        /* Group 13 */
+        .p-group13 { left: 131px; top: 629px; width: 339px; height: auto; z-index: 8; }
+        /* Group 12 */
+        .p-group12 { left: 244px; top: 552px; width: 339px; height: auto; z-index: 7; }
+        /* Group 11 */
+        .p-group11 { left: 395px; top: 454px; width: 389px; height: auto; z-index: 6; }
+        /* Group 10 */
+        .p-group10 { left: 558px; top: 389px; width: 339px; height: auto; z-index: 5; }
+        /* Group 5 */
+        .p-group5 { left: 693px; top: 342px; width: 415px; height: auto; z-index: 4; }
+        /* Group 8 */
+        .p-group8 { left: 794px; top: 269px; width: 339px; height: auto; z-index: 3; }
+        
+        /* Floating Groups */
+        /* Group 6 */
+        .p-group6 { left: 1018px; top: 145px; width: 343px; height: auto; z-index: 1; }
+        /* Group 7 */
+        .p-group7 { left: 862px; top: 206px; width: 406px; height: auto; z-index: 2; }
+        /* Group 9 */
+        .p-group9 { left: 1147px; top: 99px; width: 339px; height: auto; z-index: 0; }
+
+        @media (max-width: 1537px) {
+            .photo-stage {
+                transform: scale(0.6); 
+                /* Simple scaling for smaller screens, or rely on scroll */
+                margin-bottom: -400px; /* Compensate for empty space after scale */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="frame2" style="height: auto; min-height: 100vh; overflow: hidden;">
+        <div class="group3">
+            <p class="home">Home</p>
+            <p class="home">About</p>
+        </div>
+
+        <div class="subContent">
+            <div class="title">摄影集</div>
+            
+            <!-- The Stream (Bottom to Top visual stacking) -->
+            <!-- Order in DOM determines default z-index if not set, but we set explicit z-index -->
+            <img src="images/photo_group13.png" class="photo-item p-group13" alt="Photo Group 13">
+            <img src="images/photo_group12.png" class="photo-item p-group12" alt="Photo Group 12">
+            <img src="images/photo_group11.png" class="photo-item p-group11" alt="Photo Group 11">
+            <img src="images/photo_group10.png" class="photo-item p-group10" alt="Photo Group 10">
+            <img src="images/photo_group5.png" class="photo-item p-group5" alt="Photo Group 5">
+            <img src="images/photo_group8.png" class="photo-item p-group8" alt="Photo Group 8">
+            
+            <!-- Floating Groups -->
+            <img src="images/photo_group6.png" class="photo-item p-group6" alt="Photo Group 6">
+            <img src="images/photo_group7.png" class="photo-item p-group7" alt="Photo Group 7">
+            <img src="images/photo_group9.png" class="photo-item p-group9" alt="Photo Group 9">
+
+            <p class="back" onclick="location.href='index.html'">← 返回首页</p>
+        </div>
+
+        <div class="line1" style="margin-top: 100px;"></div>
+
+        <div class="group21">
+            <div class="group16">
+                <p class="home">Email</p>
+                <p class="zhaomou001GmailCom">zhaomou001@gmail.com</p>
+            </div>
+            <div class="group17">
+                <p class="home">Instagram</p>
+                <p class="zhaomou001GmailCom">@Blankoz</p>
+            </div>
+            <div class="group16">
+                <p class="home">小红书</p>
+                <p class="zhaomou001GmailCom">@花生怪人</p>
+            </div>
+            <div class="group16">
+                <p class="home">bili</p>
+                <p class="zhaomou001GmailCom">@追尾气的少年_</p>
+            </div>
+            <div class="group16">
+                <p class="home">steam</p>
+                <p class="zhaomou001GmailCom">@花生怪人</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var items = document.querySelectorAll('.photo-item');
+            items.forEach(function (el) {
+                var cls = Array.from(el.classList).find(function (c) { return c.indexOf('p-group') === 0; });
+                if (!cls) return;
+                var id = cls.replace('p-','');
+                el.addEventListener('click', function () {
+                    location.href = 'photo-detail.html?id=' + id;
+                });
+            });
+            var navs = document.querySelectorAll('.group3 .home');
+            navs.forEach(function (el) {
+                var t = el.textContent.trim();
+                if (t === 'About') {
+                    el.style.cursor = 'pointer';
+                    el.setAttribute('role', 'link');
+                    el.tabIndex = 0;
+                    function goAbout() { window.location.href = 'about.html'; }
+                    el.addEventListener('click', goAbout);
+                    el.addEventListener('keydown', function (e) {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            goAbout();
+                        }
+                    });
+                } else if (t === 'Home') {
+                    el.style.cursor = 'pointer';
+                    el.setAttribute('role', 'link');
+                    el.tabIndex = 0;
+                    function goHome() { window.location.href = 'index.html'; }
+                    el.addEventListener('click', goHome);
+                    el.addEventListener('keydown', function (e) {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            goHome();
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

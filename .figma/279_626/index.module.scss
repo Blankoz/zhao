@@ -1,0 +1,220 @@
+* {
+  box-sizing: border-box;
+}
+
+.frame {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #f9f9f7;
+  padding: 56px 119px 69px 76px;
+  width: 1280px;
+  height: 906px;
+  overflow: hidden;
+
+  .group3 {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+    justify-content: space-between;
+    margin-right: 38px;
+    margin-left: 81px;
+    min-width: 966px;
+    height: 15px;
+
+    .home {
+      line-height: 15px;
+      letter-spacing: -0.49px;
+      color: #2c2c2cc2;
+      font-family: "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 12px;
+    }
+  }
+
+  .text {
+    margin: 59px 0px 0px;
+    width: 81px;
+    line-height: 33px;
+    letter-spacing: -1.1px;
+    color: #2c2c2c;
+    font-family: Huiwen-mincho, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+    font-size: 27px;
+  }
+
+  .autoWrapper {
+    position: relative;
+    margin-top: 223px;
+    margin-left: 145px;
+    width: 840px;
+    height: 85px;
+
+    .text2 {
+      line-height: 23px;
+      letter-spacing: -0.77px;
+      color: #5d5d5c;
+      font-family: Huiwen-mincho, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 19px;
+    }
+
+    .rectangle41 {
+      position: absolute;
+      right: -56px;
+      bottom: -48px;
+      width: 952px;
+      height: 20px;
+    }
+
+    .rectangle43 {
+      position: absolute;
+      right: -7px;
+      bottom: -29px;
+      width: 853px;
+      height: 191px;
+    }
+
+    .union {
+      position: absolute;
+      top: -97px;
+      left: 5px;
+      width: 830px;
+      height: 84px;
+    }
+
+    .union2 {
+      position: absolute;
+      top: -75px;
+      left: 2px;
+      width: 835px;
+      height: 84px;
+    }
+
+    .group25 {
+      position: absolute;
+      top: -50px;
+      right: -1px;
+      width: 840px;
+      height: 84px;
+    }
+
+    .union3 {
+      display: flex;
+      position: absolute;
+      top: -23px;
+      right: -1px;
+      align-items: flex-start;
+      padding: 11px 110px 51px 619px;
+      width: 840px;
+      height: 85px;
+      background-image: url(../image/mmbn5dt8-t14rgfa.svg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+
+    .union4 {
+      display: flex;
+      position: absolute;
+      top: 0;
+      left: 0;
+      align-items: flex-start;
+      padding: 7px 345px 54px 365px;
+      width: 840px;
+      height: 85px;
+      background-image: url(../image/mmbn5dt8-w2r11pr.svg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+
+    .group24 {
+      display: flex;
+      position: absolute;
+      right: -6px;
+      bottom: -29px;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 849px;
+      height: 84px;
+
+      .rectangle45 {
+        display: flex;
+        align-items: center;
+        align-self: stretch;
+        margin-right: 625px;
+        margin-left: 41px;
+        padding: 7px 35px 8px 38px;
+        background-image: url(../image/mmbn5dt8-wsds0bd.svg);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        .text3 {
+          line-height: 23px;
+          letter-spacing: -0.77px;
+          color: #ffffff;
+          font-family: Huiwen-mincho, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 19px;
+        }
+      }
+
+      .rectangle44 {
+        width: 849px;
+        height: 46px;
+      }
+    }
+  }
+
+  .rectangle42 {
+    margin-top: 48px;
+    margin-left: 88px;
+    width: 952px;
+    height: 32px;
+  }
+
+  .line2 {
+    margin-top: 174px;
+    margin-left: 43px;
+    background: #2c2c2c;
+    width: 1042px;
+    height: 1px;
+  }
+
+  .group21 {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+    justify-content: space-between;
+    margin: 47px 38px 0px 81px;
+    min-width: 966px;
+    height: 32px;
+
+    .zhaomou001GmailCom {
+      margin: 6px 0px 0px;
+      line-height: 13px;
+      letter-spacing: -0.44px;
+      color: #2c2c2cc2;
+      font-family: "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 11px;
+    }
+
+    .email {
+      line-height: 13px;
+      letter-spacing: -0.44px;
+      color: #2c2c2cc2;
+      font-family: "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 11px;
+    }
+
+    .group16 {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .group17 {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+}

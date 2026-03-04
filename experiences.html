@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人经历</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .back { margin-top: 48px; cursor: pointer; color: #2c2c2c; font-family: "Huiwen-mincho", sans-serif; }
+        .back:hover { color: #000; }
+        .title { font-family: "Huiwen-mincho", "Noto Sans SC", sans-serif; font-size: 32px; color: #2c2c2c; margin-top: 200px; margin-left: 43px; }
+        .long { min-height: 1969px; height: auto; overflow: visible; align-items: flex-start; }
+        
+        /* Map Area */
+        .world-map-container {
+            margin: 60px 0;
+            position: relative;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+        .world-map {
+            width: auto;
+            max-width: 1022px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* Timeline Area */
+        .timeline-list {
+            position: relative;
+            margin-left: 43px;
+            padding-left: 30px; /* Space for line and dots */
+        }
+        
+        .timeline-line {
+            position: absolute;
+            top: 6px;
+            bottom: 6px;
+            left: 5px; /* Center of dot (12px width -> 6px center) - 1px width line -> left 5.5px approx */
+            width: 1px;
+            background: #999998;
+            z-index: 0;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 32px;
+            z-index: 1;
+        }
+
+        .timeline-marker {
+            display: flex;
+            align-items: center;
+        }
+
+        .dot {
+            position: absolute;
+            left: -30px; /* Pull back to the line position */
+            width: 12px;
+            height: 12px;
+            background: #d9d9d9;
+            border: 1px solid #000;
+            border-radius: 50%;
+            z-index: 2;
+        }
+
+        .time-text {
+            font-family: "Huiwen-mincho", sans-serif;
+            font-size: 24px;
+            color: #2c2c2c;
+            letter-spacing: -0.97px;
+            line-height: 29px;
+            margin: 0;
+        }
+
+        .desc-text {
+            font-family: "Huiwen-mincho", sans-serif;
+            font-size: 15px;
+            color: rgba(44, 44, 44, 0.47); /* #2c2c2c78 */
+            letter-spacing: -0.58px;
+            line-height: 17px;
+            margin: 5px 0 0 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="frame2 long">
+        <div class="group3">
+            <p class="home">Home</p>
+            <p class="home">About</p>
+        </div>
+
+        <div class="title">个人经历</div>
+        
+        <div class="world-map-container">
+            <img class="world-map" src=".figma/image/screenshot_288_1318.png" alt="世界地图">
+        </div>
+
+        <div class="timeline-list">
+            <div class="timeline-line"></div>
+
+            <!-- Item 1 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="dot"></div>
+                    <p class="time-text">2020 —— 2023</p>
+                </div>
+                <p class="desc-text">不知名大专 （广西 桂林）</p>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="dot"></div>
+                    <p class="time-text">2023/4 —— 2023/7</p>
+                </div>
+                <p class="desc-text">3D舞美建模 （山东 青岛）</p>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="dot"></div>
+                    <p class="time-text">2023/7 —— 2023/9</p>
+                </div>
+                <p class="desc-text">luneurs 挖冰激凌的 （上海）</p>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="dot"></div>
+                    <p class="time-text">2023/9 —— 2023/10</p>
+                </div>
+                <p class="desc-text">luneurs 挖冰激凌的 （江苏 南京）</p>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="dot"></div>
+                    <p class="time-text">2023/11 —— 2024/6</p>
+                </div>
+                <p class="desc-text">品牌设计兼咖啡师 （江苏 南京）</p>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="dot"></div>
+                    <p class="time-text">2024/7 —— 2024/8</p>
+                </div>
+                <p class="desc-text">杭州in77快闪店店员 （浙江 杭州）</p>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="dot"></div>
+                    <p class="time-text">2024/12 —— 2025/2</p>
+                </div>
+                <p class="desc-text">美医爱康品牌设计 （浙江 杭州）</p>
+            </div>
+            
+            <!-- Item 8 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="dot"></div>
+                    <p class="time-text">2025/2 —— 2025/9</p>
+                </div>
+                <p class="desc-text">杭一末平面设计 （浙江 杭州）</p>
+            </div>
+            
+            <!-- Item 9 -->
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="dot"></div>
+                    <p class="time-text">2025/9 —— 至今</p>
+                </div>
+                <p class="desc-text">专业啃老户</p>
+            </div>
+
+        </div>
+
+        <p class="back" onclick="location.href='index.html'">← 返回首页</p>
+
+        <div class="line1"></div>
+
+        <div class="group21">
+            <div class="group16">
+                <p class="home">Email</p>
+                <p class="zhaomou001GmailCom">zhaomou001@gmail.com</p>
+            </div>
+            <div class="group17">
+                <p class="home">Instagram</p>
+                <p class="zhaomou001GmailCom">@Blankoz</p>
+            </div>
+            <div class="group16">
+                <p class="home">小红书</p>
+                <p class="zhaomou001GmailCom">@花生怪人</p>
+            </div>
+            <div class="group16">
+                <p class="home">bili</p>
+                <p class="zhaomou001GmailCom">@追尾气的少年_</p>
+            </div>
+            <div class="group16">
+                <p class="home">steam</p>
+                <p class="zhaomou001GmailCom">@花生怪人</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        (function () {
+            var links = document.querySelectorAll('.group3 .home');
+            links.forEach(function (el) {
+                var t = el.textContent.trim();
+                if (t === 'Home') {
+                    el.style.cursor = 'pointer';
+                    el.setAttribute('role', 'link');
+                    el.tabIndex = 0;
+                    function goHome() { window.location.href = 'index.html'; }
+                    el.addEventListener('click', goHome);
+                    el.addEventListener('keydown', function (e) {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            goHome();
+                        }
+                    });
+                } else if (t === 'About') {
+                    el.style.cursor = 'pointer';
+                    el.setAttribute('role', 'link');
+                    el.tabIndex = 0;
+                    function goAbout() { window.location.href = 'about.html'; }
+                    el.addEventListener('click', goAbout);
+                    el.addEventListener('keydown', function (e) {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            goAbout();
+                        }
+                    });
+                }
+            });
+        })();
+    </script>
+</body>
+</html>

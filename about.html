@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自我介绍</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background-image: url('images/about_bg.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .frame2 {
+            background: transparent; /* Override white/default background to show texture */
+            min-height: 100vh;
+            margin: auto;
+            position: relative;
+        }
+        .subContent { 
+            margin-top: 180px; 
+            padding-right: 74px; 
+            padding-left: 43px; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            width: 100%;
+        }
+        /* New Container for animations */
+        .image-container {
+            position: relative;
+            margin-top: 190px;
+            width: 313px;
+            height: 228px;
+        }
+        .center-img {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            z-index: 10;
+            cursor: pointer;
+            /* box-shadow: 0 4px 30px rgba(0,0,0,0.2); optional from figma */
+        }
+        
+        /* Card Styles */
+        .card {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.5);
+            opacity: 0;
+            width: 279px; /* From Figma */
+            height: auto;
+            z-index: 5;
+            transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+            pointer-events: none; /* Initially non-interactive */
+        }
+        
+        /* Animation States */
+        @keyframes shake {
+            0% { transform: translate(1px, 1px) rotate(0deg); }
+            10% { transform: translate(-1px, -2px) rotate(-1deg); }
+            20% { transform: translate(-3px, 0px) rotate(1deg); }
+            30% { transform: translate(3px, 2px) rotate(0deg); }
+            40% { transform: translate(1px, -1px) rotate(1deg); }
+            50% { transform: translate(-1px, 2px) rotate(-1deg); }
+            60% { transform: translate(-3px, 1px) rotate(0deg); }
+            70% { transform: translate(3px, 1px) rotate(-1deg); }
+            80% { transform: translate(-1px, -1px) rotate(1deg); }
+            90% { transform: translate(1px, 2px) rotate(0deg); }
+            100% { transform: translate(1px, -2px) rotate(-1deg); }
+        }
+        
+        .shaking {
+            animation: shake 0.5s;
+        }
+        
+        /* Active State for Cards */
+        .show-cards .card-game {
+            transform: translate(470px, -60px) translate(-110%, -60%) rotate(-15deg) scale(1.5);
+            opacity: 1;
+            pointer-events: auto;
+        }
+        
+        .show-cards .card-intro {
+            transform: translate(-500px, -50px) translate(10%, -40%) rotate(10deg) scale(1.5);
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .back { margin-top: 40px; cursor: pointer; color: #2c2c2c; }
+        .back:hover { color: #000; }
+        .title { font-family: "Huiwen-mincho", "Noto Sans SC", sans-serif; font-size: 32px; color: #2c2c2c; }
+        .content { margin-top: 16px; color: #2c2c2c; }
+        .line1 { margin-top: 226px; }
+        .group21 { margin-top: 179px; }
+    </style>
+</head>
+<body>
+    <div class="frame2">
+        <div class="group3">
+            <p class="home">Home</p>
+            <p class="home">About</p>
+        </div>
+
+        <div class="subContent">
+            <div class="image-container" id="imageContainer">
+                <img src="images/about_center.png" alt="About Image" class="center-img" id="centerImg">
+                <img src="images/about_card_game.png" class="card card-game" alt="Game Life Card">
+                <img src="images/about_card_intro.png" class="card card-intro" alt="Intro Card">
+            </div>
+        </div>
+
+        <div class="group21">
+            <div class="group16">
+                <p class="home">Email</p>
+                <p class="zhaomou001GmailCom">zhaomou001@gmail.com</p>
+            </div>
+            <div class="group17">
+                <p class="home">Instagram</p>
+                <p class="zhaomou001GmailCom">@Blankoz</p>
+            </div>
+            <div class="group16">
+                <p class="home">小红书</p>
+                <p class="zhaomou001GmailCom">@花生怪人</p>
+            </div>
+            <div class="group16">
+                <p class="home">bili</p>
+                <p class="zhaomou001GmailCom">@追尾气的少年_</p>
+            </div>
+            <div class="group16">
+                <p class="home">steam</p>
+                <p class="zhaomou001GmailCom">@花生怪人</p>
+            </div>
+        </div>
+    </div>
+<script>
+    (function () {
+        // Animation Logic for About Image
+        var container = document.getElementById('imageContainer');
+        var img = document.getElementById('centerImg');
+        
+        if (img && container) {
+            img.addEventListener('click', function() {
+                // If already showing cards, maybe we want to toggle back? 
+                // Or just re-shake? User said "click shakes and spits out".
+                // Let's reset if it's already done, or just do the effect.
+                
+                // Add shake class
+                img.classList.remove('shaking');
+                void img.offsetWidth; // trigger reflow
+                img.classList.add('shaking');
+                
+                // Show cards after a short delay (e.g. half-way through shake)
+                setTimeout(function() {
+                    container.classList.add('show-cards');
+                }, 250);
+            });
+        }
+
+        var home = document.querySelector('.group3 .home');
+        if (!home) return;
+        home.style.cursor = 'pointer';
+        home.setAttribute('role', 'link');
+        home.tabIndex = 0;
+        function go() { window.location.href = 'index.html'; }
+        home.addEventListener('click', go);
+        home.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                go();
+            }
+        });
+        var aboutLink = Array.from(document.querySelectorAll('.group3 .home')).find(function(el){ return el.textContent.trim() === 'About'; });
+        if (aboutLink) {
+            aboutLink.style.cursor = 'pointer';
+            aboutLink.setAttribute('role', 'link');
+            aboutLink.tabIndex = 0;
+            function goAbout(){ window.location.href = 'about.html'; }
+            aboutLink.addEventListener('click', goAbout);
+            aboutLink.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); goAbout(); }});
+        }
+    })();
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+* {
+  box-sizing: border-box;
+}
+
+.gradient {
+  position: relative;
+  opacity: 0.26;
+  width: 431px;
+  height: 440px;
+
+  .eclipse {
+    position: absolute;
+    top: 25px;
+    left: 0;
+    border-radius: 50%;
+    width: 415px;
+    height: 415px;
+    background-image: linear-gradient(180deg, #ff7bca 0%, #ffc56f75 100%);
+    filter: blur(100px);
+  }
+
+  .planet {
+    position: absolute;
+    top: 0;
+    left: 127px;
+    border-radius: 50%;
+    width: 304px;
+    height: 304px;
+    background-image: linear-gradient(
+      180deg,
+      #f22fb0 0%,
+      #f58a2500 100%,
+      #7061a3 100%
+    );
+    filter: blur(50px);
+  }
+}
